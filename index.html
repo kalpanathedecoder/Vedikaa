@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vedika ❤️ Kshitij — 2 January 2027</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:Georgia,'Times New Roman',serif;color:#5a2436;overflow-x:hidden;text-align:center;
+    background:
+      radial-gradient(ellipse 90% 42% at 50% -6%,rgba(255,214,224,.95),transparent 62%),
+      radial-gradient(ellipse 60% 30% at 8% 30%,rgba(255,228,236,.8),transparent 65%),
+      radial-gradient(ellipse 60% 30% at 92% 55%,rgba(255,240,220,.85),transparent 65%),
+      linear-gradient(180deg,#ffffff 0%,#fff7f9 34%,#fff0f4 62%,#fffaf1 100%);
+    min-height:100vh}
+  /* ---- White palace: domes, arches, columns (pure CSS, no images needed) ---- */
+  .palace{position:fixed;inset:auto 0 0 0;height:46vh;z-index:0;pointer-events:none;opacity:.55}
+  .palace svg{width:100%;height:100%;display:block}
+  .columns{position:fixed;top:0;bottom:0;width:74px;z-index:0;pointer-events:none;opacity:.5;
+    background:repeating-linear-gradient(90deg,#fff 0 10px,#f3dbe2 10px 14px,#fff 14px 26px,#ecd0da 26px 30px);
+    box-shadow:inset -14px 0 24px rgba(194,24,91,.10)}
+  .columns.left{left:0}.columns.right{right:0;transform:scaleX(-1)}
+  .arch{position:relative;margin:0 auto;max-width:880px;padding:26px 18px 0}
+  .arch:before{content:"";position:absolute;inset:8px 6px auto 6px;height:340px;border:3px solid rgba(212,175,55,.55);
+    border-bottom:none;border-radius:440px 440px 0 0;pointer-events:none}
+  .arch:after{content:"";position:absolute;inset:26px 24px auto 24px;height:322px;border:1.5px solid rgba(244,143,177,.65);
+    border-bottom:none;border-radius:420px 420px 0 0;pointer-events:none}
+  .chandelier{font-size:44px;animation:sway 5s ease-in-out infinite;filter:drop-shadow(0 8px 14px rgba(212,175,55,.45))}
+  @keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+  .petal{position:fixed;top:-44px;opacity:.9;animation:fall linear infinite;pointer-events:none;z-index:1}
+  @keyframes fall{to{transform:translateY(112vh) rotate(330deg)}}
+  .sparkle{position:fixed;pointer-events:none;z-index:1;animation:twinkle 2.6s ease-in-out infinite}
+  @keyframes twinkle{0%,100%{opacity:.15;transform:scale(.7)}50%{opacity:1;transform:scale(1.25)}}
+  .wrap{position:relative;z-index:2;max-width:820px;margin:0 auto;padding:34px 24px 90px}
+  .toran{font-size:30px;letter-spacing:10px;margin-top:14px}
+  .eyebrow{letter-spacing:6px;text-transform:uppercase;font-size:13px;color:#b07d2b;margin-top:22px}
+  h1{font-size:clamp(44px,9.5vw,84px);font-weight:normal;margin:14px 0 8px;line-height:1.08;
+     text-shadow:0 6px 34px rgba(255,182,193,.65)}
+  h1 .heart{color:#e75480;display:inline-block;animation:beat 1.8s ease-in-out infinite}
+  @keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.16)}}
+  .date{font-size:clamp(17px,3.6vw,23px);letter-spacing:5px;text-transform:uppercase;color:#c2185b}
+  .goldline{margin:32px auto;width:min(340px,80%);height:2px;
+    background:linear-gradient(90deg,transparent,#d4af37,#f48fb1,#d4af37,transparent)}
+  #countdown{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:8px 0 4px}
+  .box{background:rgba(255,255,255,.92);border:1px solid rgba(212,175,55,.65);border-radius:18px;
+    padding:18px 10px;width:92px;box-shadow:0 14px 34px rgba(194,24,91,.13)}
+  .box b{display:block;font-size:36px;color:#c2185b}
+  .box span{font-size:11px;letter-spacing:2px;text-transform:uppercase;opacity:.85}
+  section{margin:56px 0;opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s ease}
+  section.show{opacity:1;transform:none}
+  .card{background:rgba(255,255,255,.86);border:1px solid rgba(244,143,177,.55);border-radius:26px;
+    padding:40px 34px;backdrop-filter:blur(7px);box-shadow:0 24px 60px rgba(194,24,91,.15);
+    text-align:left;line-height:1.9;font-size:18.5px;position:relative}
+  .card:before{content:"🌹";position:absolute;top:-20px;left:50%;transform:translateX(-50%);font-size:34px;
+    background:#fff;border-radius:50%;padding:2px 10px;box-shadow:0 8px 22px rgba(194,24,91,.18)}
+  .card h2{text-align:center;font-weight:normal;color:#c2185b;margin:8px 0 18px;font-size:28px}
+  .card p{margin-bottom:15px}
+  .hindi{color:#8e2447}
+  .scene{font-size:56px;margin-bottom:6px;filter:drop-shadow(0 10px 18px rgba(194,24,91,.22))}
+  .scene-title{letter-spacing:4px;text-transform:uppercase;font-size:13px;color:#b07d2b;margin-bottom:14px}
+  .journey{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:8px}
+  .stop{background:rgba(255,255,255,.9);border:1px solid rgba(212,175,55,.6);border-radius:999px;
+    padding:12px 20px;font-size:16px;box-shadow:0 10px 26px rgba(194,24,91,.11)}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin-top:10px}
+  .frame{aspect-ratio:3/4;border-radius:20px;border:3px solid rgba(212,175,55,.7);
+    background:linear-gradient(160deg,#fff,#ffeef3 55%,#fff7e8);display:flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:8px;font-size:42px;color:#c2185b;
+    box-shadow:0 16px 38px rgba(194,24,91,.14)}
+  .frame small{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#8e2447}
+  .wishwall{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:10px}
+  .wish{background:rgba(255,255,255,.9);border:1px solid rgba(244,143,177,.5);border-radius:20px;
+    padding:24px 18px;font-size:17px;line-height:1.7;box-shadow:0 14px 34px rgba(194,24,91,.11)}
+  .wish .big{font-size:34px;display:block;margin-bottom:8px}
+  button{font-family:inherit;font-size:18px;cursor:pointer;border:1px solid rgba(212,175,55,.7);border-radius:999px;
+    padding:16px 34px;margin:12px 6px 0;background:linear-gradient(135deg,#fff,#f8bbd0);color:#6d1239;font-weight:bold;
+    box-shadow:0 12px 30px rgba(194,24,91,.2);transition:transform .15s}
+  button:hover{transform:translateY(-3px) scale(1.04)}
+  .burst{position:fixed;font-size:27px;pointer-events:none;z-index:6;animation:burst 1.5s ease-out forwards}
+  @keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(210deg);opacity:0}}
+  .finale{font-size:clamp(30px,6vw,46px);line-height:1.35}
+  footer{margin-top:60px;opacity:.92;font-size:16.5px;line-height:1.9}
+  .scrollhint{margin-top:34px;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:#b07d2b;animation:bob 2s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+
+  .scrollwrap{max-width:720px;margin:0 auto}
+  .scroll-closed{background:linear-gradient(180deg,#fffdf6,#fdf0dc);border:2px solid rgba(212,175,55,.75);
+    border-radius:18px;padding:44px 24px;box-shadow:0 24px 60px rgba(194,24,91,.16);position:relative}
+  .scroll-closed:before,.scroll-closed:after{content:"";position:absolute;left:-14px;right:-14px;height:26px;border-radius:999px;
+    background:linear-gradient(180deg,#e8c97a,#b8860b 55%,#e8c97a);box-shadow:0 8px 20px rgba(184,134,11,.35)}
+  .scroll-closed:before{top:-13px}.scroll-closed:after{bottom:-13px}
+  .seal{font-size:58px;filter:drop-shadow(0 10px 18px rgba(194,24,91,.3))}
+  .scroll-open{display:none;background:linear-gradient(180deg,#fffdf6,#fdf3e0);border:2px solid rgba(212,175,55,.75);
+    border-radius:14px;padding:52px 36px;text-align:left;line-height:1.95;font-size:18.5px;position:relative;
+    box-shadow:0 24px 60px rgba(194,24,91,.16);transform-origin:top center;animation:unroll 1.1s ease both}
+  .scroll-open:before,.scroll-open:after{content:"";position:absolute;left:-14px;right:-14px;height:26px;border-radius:999px;
+    background:linear-gradient(180deg,#e8c97a,#b8860b 55%,#e8c97a);box-shadow:0 8px 20px rgba(184,134,11,.35)}
+  .scroll-open:before{top:-13px}.scroll-open:after{bottom:-13px}
+  @keyframes unroll{from{transform:scaleY(.08);opacity:0}to{transform:scaleY(1);opacity:1}}
+  .scroll-open h2{text-align:center;font-weight:normal;color:#c2185b;margin-bottom:18px;font-size:28px}
+  .scroll-open p{margin-bottom:15px}
+  .doors{position:relative;max-width:760px;margin:0 auto;height:430px;border-radius:26px;overflow:hidden;
+    border:3px solid rgba(212,175,55,.7);box-shadow:0 26px 64px rgba(194,24,91,.18);
+    background:radial-gradient(ellipse at 50% 38%,#fff7e8,#ffeef3 58%,#fff)}
+  .door{position:absolute;top:0;bottom:0;width:50.5%;z-index:3;transition:transform 1.8s cubic-bezier(.65,0,.25,1);
+    background:repeating-linear-gradient(90deg,#ffffff 0 34px,#f7e3ea 34px 40px,#ffffff 40px 74px,#eed3dd 74px 80px);
+    display:flex;align-items:center;justify-content:center;font-size:52px}
+  .door.left{left:0;border-right:3px solid rgba(212,175,55,.85);transform-origin:left center}
+  .door.right{right:0;border-left:3px solid rgba(212,175,55,.85);transform-origin:right center}
+  .doors.open .door.left{transform:translateX(-106%)}
+  .doors.open .door.right{transform:translateX(106%)}
+  .door-knob{position:absolute;top:50%;font-size:30px;z-index:4}
+  .behind{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:10px;padding:28px 22px;overflow:auto}
+  .behind .wishline{font-size:clamp(17px,3.4vw,21px);line-height:1.55;color:#8e2447}
+  .doors-btn{position:relative;z-index:5;margin-top:20px}
+  @media(max-width:640px){.columns{display:none}.card{padding:34px 22px}}
+</style>
+</head>
+<body>
+
+<div class="columns left"></div><div class="columns right"></div>
+<div class="palace" aria-hidden="true">
+  <svg viewBox="0 0 1440 460" preserveAspectRatio="none">
+    <g fill="#ffffff" stroke="#e9c9d4" stroke-width="2">
+      <rect x="0" y="330" width="1440" height="130"/>
+      <rect x="90" y="240" width="180" height="220"/><rect x="1170" y="240" width="180" height="220"/>
+      <path d="M90 240 Q180 130 270 240 Z"/><path d="M1170 240 Q1260 130 1350 240 Z"/>
+      <rect x="470" y="270" width="500" height="190"/>
+      <path d="M470 270 Q720 40 970 270 Z"/>
+      <rect x="712" y="30" width="16" height="70"/><circle cx="720" cy="26" r="14" fill="#f8bbd0"/>
+      <circle cx="180" cy="150" r="10" fill="#f8bbd0"/><circle cx="1260" cy="150" r="10" fill="#f8bbd0"/>
+    </g>
+    <g fill="#ffe3ec">
+      <path d="M150 460 v-90 a30 30 0 0 1 60 0 v90 Z"/><path d="M1230 460 v-90 a30 30 0 0 1 60 0 v90 Z"/>
+      <path d="M560 460 v-110 a34 34 0 0 1 68 0 v110 Z"/><path d="M686 460 v-130 a34 34 0 0 1 68 0 v130 Z"/>
+      <path d="M812 460 v-110 a34 34 0 0 1 68 0 v110 Z"/>
+    </g>
+  </svg>
+</div>
+
+<div class="wrap">
+  <div class="arch">
+    <div class="chandelier">✨🕯️✨</div>
+    <div class="toran">🌹🤍🌹🤍🌹</div>
+    <div class="eyebrow">The White Palace Wedding</div>
+    <h1>Vedika <span class="heart">❤️</span> Kshitij</h1>
+    <div class="date">2 January 2027</div>
+    <div class="goldline"></div>
+    <div id="countdown">
+      <div class="box"><b id="d">–</b><span>Days</span></div>
+      <div class="box"><b id="h">–</b><span>Hours</span></div>
+      <div class="box"><b id="m">–</b><span>Minutes</span></div>
+      <div class="box"><b id="s">–</b><span>Seconds</span></div>
+    </div>
+    <div class="scrollhint">Scroll for the celebration ↓</div>
+  </div>
+
+  <section>
+    <div class="scene">📜</div><div class="scene-title">A Royal Scroll For Vedika</div>
+    <div class="scrollwrap">
+      <div class="scroll-closed" id="scrollClosed">
+        <div class="seal">🌹</div>
+        <p style="font-size:20px;margin:14px 0 6px">A note from Kalpana, sealed with love</p>
+        <button onclick="openScroll(event)">📜 Open</button>
+      </div>
+      <div class="scroll-open" id="scrollOpen">
+        <h2>🌹 A Note From Kalpana</h2>
+        <p class="hindi">याद है वेदिका? दिसंबर में मुंबई में हमने तय किया था — <b>“वेदिका की शादी में जाएँगे, yayyy!”</b></p>
+        <p>And look, that day is almost here. I won't be able to be there in person, and honestly, I wanted to see a Maharashtrian wedding, meet you, meet everyone. My heart is a little sad to miss it.</p>
+        <p>I wish you a lifetime of love, laughter and togetherness, Vedika ❤️ Kshitij, take good care of my friend!</p>
+        <p><b>And yes — send lots and lots of pictures!</b> 📸 Every ritual, every smile. I'll be clapping for you from right here. 👏</p>
+        <p style="text-align:center">🌹🤍🌹</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="scene">🏰</div><div class="scene-title">The Palace Doors Of Wishes</div>
+    <div class="doors" id="palaceDoors">
+      <div class="behind">
+        <div class="wishline">✈️ Travel the whole world together</div>
+        <div class="wishline">😂 Laugh every single day</div>
+        <div class="wishline">❤️ Fall in love again and again</div>
+        <div class="wishline">🏡 Build a home full of warmth and roses</div>
+        <div class="wishline">🌅 Watch a thousand sunsets side by side</div>
+        <div class="wishline">💃 Dance in the rain, sing in the kitchen</div>
+        <div class="wishline">🤝 Hold hands through every season of life</div>
+        <div class="wishline">✨ And grow old, still smiling at each other</div>
+      </div>
+      <div class="door left">🌹<span class="door-knob" style="right:14px">✨</span></div>
+      <div class="door right">🌹<span class="door-knob" style="left:14px">✨</span></div>
+    </div>
+    <button class="doors-btn" onclick="openDoors(event)">🏰 Open The Palace Doors</button>
+  </section>
+
+  <section>
+    <div class="scene">💌</div><div class="scene-title">Wishes For You Both</div>
+    <div class="wishwall">
+      <div class="wish"><span class="big">❤️</span>A lifetime of love</div>
+      <div class="wish"><span class="big">😂</span>Endless laughter</div>
+      <div class="wish"><span class="big">🤝</span>Beautiful togetherness</div>
+      <div class="wish"><span class="big">🌹</span>A home full of roses</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="card">
+      <h2>✨ And Before I Forget…</h2>
+      <p style="text-align:center"><b>Happy New Year!</b> 🎆 You'll be busy then, so I'm saying it now itself. May the new year bring you love, happiness, and a beautiful new beginning.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="scene">🎆🌹🎆</div>
+    <div class="finale">Vedika ❤️ Kshitij<br>2 January 2027</div>
+    <div class="goldline"></div>
+    <button onclick="shower(event)">🌹 Shower Roses</button>
+    <button onclick="clap(event)">👏 Clap For Them</button>
+    <button onclick="fireworks(event)">🎆 New Year Fireworks</button>
+  </section>
+
+  <footer>
+    Vedika ❤️ Kshitij — 2 January 2027<br>
+    With love, from Kalpana 🌹
+  </footer>
+</div>
+
+<script>
+  // Falling roses
+  const petals=['🌹','🤍','🌸','✨','🌹'];
+  for(let i=0;i<34;i++){
+    const p=document.createElement('div');p.className='petal';
+    p.textContent=petals[i%petals.length];
+    p.style.left=Math.random()*100+'vw';
+    p.style.animationDuration=(7+Math.random()*9)+'s';
+    p.style.animationDelay=(-Math.random()*14)+'s';
+    p.style.fontSize=(15+Math.random()*18)+'px';
+    document.body.appendChild(p);
+  }
+  // Twinkling palace sparkles
+  for(let i=0;i<42;i++){
+    const s=document.createElement('div');s.className='sparkle';s.textContent='✨';
+    s.style.left=Math.random()*100+'vw';s.style.top=Math.random()*100+'vh';
+    s.style.fontSize=(10+Math.random()*14)+'px';
+    s.style.animationDelay=(-Math.random()*3)+'s';
+    document.body.appendChild(s);
+  }
+  // Countdown to 2 January 2027, 9:00 AM IST
+  const target=new Date('2027-01-02T09:00:00+05:30').getTime();
+  function tick(){
+    let diff=Math.max(0,target-Date.now());
+    d.textContent=Math.floor(diff/86400000);
+    h.textContent=Math.floor(diff/3600000)%24;
+    m.textContent=Math.floor(diff/60000)%60;
+    s.textContent=Math.floor(diff/1000)%60;
+  }
+  const d=document.getElementById('d'),h=document.getElementById('h'),
+        m=document.getElementById('m'),s=document.getElementById('s');
+  tick();setInterval(tick,1000);
+  // Reveal each palace hall as you scroll
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.14});
+  document.querySelectorAll('section').forEach(el=>io.observe(el));
+  // Celebrations
+  function burst(x,y,emoji,n,spread,up){
+    for(let i=0;i<n;i++){
+      const b=document.createElement('div');b.className='burst';b.textContent=emoji;
+      b.style.left=x+'px';b.style.top=y+'px';
+      b.style.setProperty('--x',(Math.random()*spread-spread/2)+'px');
+      b.style.setProperty('--y',(-50-Math.random()*up)+'px');
+      document.body.appendChild(b);setTimeout(()=>b.remove(),1600);
+    }
+  }
+  function openScroll(e){
+    document.getElementById('scrollClosed').style.display='none';
+    document.getElementById('scrollOpen').style.display='block';
+    burst(e.clientX,e.clientY,'🌹',18,340,260);
+  }
+  function openDoors(e){
+    document.getElementById('palaceDoors').classList.add('open');
+    burst(e.clientX,e.clientY,'✨',24,460,380);
+    burst(e.clientX,e.clientY,'🌹',14,380,300);
+  }
+  function shower(e){burst(e.clientX,e.clientY,'🌹',26,380,280)}
+  function clap(e){burst(e.clientX,e.clientY,'👏',16,340,260);burst(e.clientX,e.clientY,'❤️',10,300,300)}
+  function fireworks(e){
+    burst(e.clientX,e.clientY,'🎆',12,520,420);
+    burst(e.clientX,e.clientY,'✨',22,560,460);
+    burst(e.clientX,e.clientY,'🌹',10,420,360);
+  }
+</script>
+</body>
+</html>
